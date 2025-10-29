@@ -1,0 +1,8 @@
+[
+    {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "role": "admin",
+        "password": "$2y$10$thwO29BlDD3fmw93LnSmJO4Aad.kC6AduAKNHITO283CKrLldtAoi"
+    }
+]
